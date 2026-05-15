@@ -1,0 +1,24 @@
+# Visual Studio build output
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VS Code
+.vscode/
+
+# Antigravity / AI tooling
+.gemini/
+.antigravityignore
